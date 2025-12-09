@@ -1,0 +1,38 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Tahoma', sans-serif;
+}
+
+.main-wrapper {
+    padding: 10px;
+    white-space: nowrap; 
+}
+
+.element {
+    display: inline-block; 
+    vertical-align: top;   
+    background-color: #eeeff2;
+    width: 100px;
+    height: 150px;
+    margin-right: 10px;     
+    
+    font-size: 40px;
+    border-left: 10px dotted #D0D0FF;
+    box-sizing: border-box;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+.element:hover {
+    color: goldenrod;
+    background-color: yellow;
+    cursor: pointer;
+}
+
+.element.final-item {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    margin: 0;       
+}
